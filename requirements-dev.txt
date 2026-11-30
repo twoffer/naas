@@ -10,6 +10,7 @@ annotated-types==0.7.0
     # via pydantic
 anyio==4.15.1
     # via
+    #   fastapi
     #   httpx
     #   starlette
 ast-serialize==0.5.0
@@ -26,7 +27,7 @@ click==8.4.1
     # via pip-tools
 coverage==7.14.1
     # via pytest-cov
-fastapi==0.141.1
+fastapi==0.165.0
     # via naas-shared
 greenlet==3.5.1
     # via sqlalchemy
@@ -34,7 +35,7 @@ h11==0.16.0
     # via httpcore
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via -r requirements-dev.in
 idna==3.18
     # via
@@ -52,6 +53,8 @@ mypy==2.1.0
     # via -r requirements-dev.in
 mypy-extensions==1.1.0
     # via mypy
+opentelemetry-api==1.45.2
+    # via fastapi
 packaging==26.2
     # via
     #   build
@@ -59,7 +62,7 @@ packaging==26.2
     #   wheel
 pathspec==1.1.1
     # via mypy
-pip-tools==7.6.1
+pip-tools==7.7.0
     # via -r requirements-dev.in
 pluggy==1.6.0
     # via
@@ -86,30 +89,30 @@ pyproject-hooks==1.2.0
     # via
     #   build
     #   pip-tools
-pytest==9.1.1
+pytest==9.2.0
     # via
     #   -r requirements-dev.in
     #   pytest-asyncio
     #   pytest-cov
     #   pytest-mock
     #   pytest-timeout
-pytest-asyncio==1.4.0
+pytest-asyncio==1.5.0
     # via -r requirements-dev.in
 pytest-cov==7.1.0
     # via -r requirements-dev.in
-pytest-mock==3.15.1
+pytest-mock==3.17.0
     # via -r requirements-dev.in
 pytest-timeout==2.4.0
     # via -r requirements-dev.in
 python-dotenv==1.2.2
     # via pydantic-settings
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via -r requirements-dev.in
 redis==8.1.0
     # via naas-shared
 rich==15.0.0
     # via -r requirements-dev.in
-ruff==0.16.6
+ruff==0.17.6
     # via -r requirements-dev.in
 sqlalchemy==2.0.51
     # via naas-shared
@@ -124,6 +127,7 @@ typing-extensions==4.16.0
     #   anyio
     #   fastapi
     #   mypy
+    #   opentelemetry-api
     #   psycopg
     #   pydantic
     #   pydantic-core

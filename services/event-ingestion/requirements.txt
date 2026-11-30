@@ -10,13 +10,14 @@ annotated-types==0.7.0
     # via pydantic
 anyio==4.15.1
     # via
+    #   fastapi
     #   starlette
     #   watchfiles
 asyncpg==0.31.0
     # via naas-shared
 click==8.4.1
     # via uvicorn
-fastapi==0.141.1
+fastapi==0.165.0
     # via
     #   -r requirements.in
     #   naas-shared
@@ -28,6 +29,8 @@ httptools==0.8.0
     # via uvicorn
 idna==3.18
     # via anyio
+opentelemetry-api==1.45.2
+    # via fastapi
 pydantic==2.13.4
     # via
     #   fastapi
@@ -41,7 +44,7 @@ python-dotenv==1.2.2
     # via
     #   pydantic-settings
     #   uvicorn
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via uvicorn
 redis==8.1.0
     # via naas-shared
@@ -55,6 +58,7 @@ typing-extensions==4.16.0
     # via
     #   anyio
     #   fastapi
+    #   opentelemetry-api
     #   pydantic
     #   pydantic-core
     #   sqlalchemy
@@ -65,7 +69,7 @@ typing-inspection==0.4.2
     #   fastapi
     #   pydantic
     #   pydantic-settings
-uvicorn==0.52.4
+uvicorn==0.55.0
     # via -r requirements.in
 uvloop==0.22.1
     # via uvicorn
