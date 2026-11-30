@@ -27,6 +27,9 @@ pip-tools>=7.5.3
 httpx>=0.28.1
 psycopg[binary]>=3.3.4
 rich>=13.9.4
+# Starlette's TestClient backend. httpx (above) stays: the demo harness and the
+# ASGITransport-based tests import it directly.
+httpx2>=2.0.0
 # Unit tests import services/*/app code. Almost all of its deps are declared by
 # naas-shared and reach this lock via the ./shared path dependency below; pyyaml
 # is the one exception — identity-normalization's config loader imports yaml at

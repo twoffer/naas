@@ -12,6 +12,7 @@ anyio==4.15.1
     # via
     #   fastapi
     #   httpx
+    #   httpx2
     #   starlette
 ast-serialize==0.5.0
     # via mypy
@@ -32,15 +33,22 @@ fastapi==0.165.0
 greenlet==3.5.1
     # via sqlalchemy
 h11==0.16.0
-    # via httpcore
+    # via
+    #   httpcore
+    #   httpcore2
 httpcore==1.0.9
     # via httpx
+httpcore2==2.16.2
+    # via httpx2
 httpx==0.29.0
+    # via -r requirements-dev.in
+httpx2==2.16.2
     # via -r requirements-dev.in
 idna==3.18
     # via
     #   anyio
     #   httpx
+    #   httpx2
 iniconfig==2.3.0
     # via pytest
 librt==0.11.0
@@ -120,12 +128,17 @@ starlette==1.7.0
     # via fastapi
 structlog==26.1.0
     # via naas-shared
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
 types-pyyaml==6.0.12.20260906
     # via -r requirements-dev.in
 typing-extensions==4.16.0
     # via
     #   anyio
     #   fastapi
+    #   httpx2
     #   mypy
     #   opentelemetry-api
     #   psycopg
