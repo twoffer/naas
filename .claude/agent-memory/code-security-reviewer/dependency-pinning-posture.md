@@ -18,7 +18,7 @@ ADR-0012 (`docs/adr/0012-dependency-pinning-reproducible-builds.md`) + `DEPENDEN
 
 ## CI (`.github/workflows/ci.yml`)
 - Actions SHA-pinned (supply-chain). `permissions: contents: read`. concurrency cancel-in-progress.
-- `lockfiles` drift job: recompiles all 4 locks (installs libldap2-dev/libsasl2-dev + `pip==26.1.2 setuptools==82.0.1 pip-tools==7.5.3`), `git diff --exit-code` on `requirements-dev.txt 'services/*/requirements.txt' demo/requirements.txt`. No `--upgrade`, so routine upstream releases don't trip it — only a stale lock does. All 3 resolver tools (pip/setuptools/pip-tools) are pinned so a runner default-pip bump can't re-resolve the closure and false-trip the job (was a LOW finding; fixed d4235f4).
+- `lockfiles` drift job: recompiles all 4 locks (installs libldap2-dev/libsasl2-dev + `pip==26.3 setuptools==82.0.1 pip-tools==7.7.0 click==8.4.1`), `git diff --exit-code` on `requirements-dev.txt 'services/*/requirements.txt' demo/requirements.txt`. No `--upgrade`, so routine upstream releases don't trip it — only a stale lock does. All 3 resolver tools (pip/setuptools/pip-tools) are pinned so a runner default-pip bump can't re-resolve the closure and false-trip the job (was a LOW finding; fixed d4235f4). click is pinned too because 8.5.0 changed the generated lock headers and false-tripped the job.
 
 ## Dependabot (`.github/dependabot.yml`)
 - pip ecosystem across all manifest dirs (`/`, `/shared`, `/demo`, `/services/*`) + github-actions, monthly, grouped (minor+patch collapsed, majors separate), `versioning-strategy: lockfile-only` (moves lock, leaves floors as declared minimums). SECURITY updates are a SEPARATE channel enabled in repo UI (Settings→Code security), not in this file.

@@ -85,7 +85,7 @@ skew resolution):
 
 ```bash
 python3 -m venv /tmp/naas-lock && source /tmp/naas-lock/bin/activate
-pip install pip==26.1.2 setuptools==82.0.1 pip-tools==7.5.3
+pip install pip==26.3 setuptools==82.0.1 pip-tools==7.7.0
 ```
 
 Pin `pip` and `setuptools` alongside `pip-tools` (as above and in the CI
