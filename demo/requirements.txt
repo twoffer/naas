@@ -4,7 +4,7 @@
 #
 #    pip-compile --output-file=demo/requirements.txt --strip-extras demo/requirements.in
 #
-anyio==4.14.2
+anyio==4.15.1
     # via httpx
 certifi==2026.10.18
     # via
@@ -32,7 +32,7 @@ pygments==2.20.0
     # via rich
 rich==15.0.0
     # via -r demo/requirements.in
-typing-extensions==4.15.0
+typing-extensions==4.16.0
     # via
     #   anyio
     #   psycopg
