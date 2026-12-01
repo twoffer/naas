@@ -132,7 +132,7 @@ truststore==0.10.5
     # via
     #   httpcore2
     #   httpx2
-types-pyyaml==6.0.12.20260906
+types-pyyaml==6.0.12.20261122
     # via -r requirements-dev.in
 typing-extensions==4.16.0
     # via
