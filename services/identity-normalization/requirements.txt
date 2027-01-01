@@ -13,11 +13,11 @@ anyio==4.15.1
     #   fastapi
     #   starlette
     #   watchfiles
-asyncpg==0.31.0
+asyncpg==0.32.0
     # via naas-shared
 click==8.4.1
     # via uvicorn
-fastapi==0.165.0
+fastapi==0.170.9
     # via
     #   -r requirements.in
     #   naas-shared
@@ -44,7 +44,7 @@ pydantic==2.13.4
     #   pydantic-settings
 pydantic-core==2.46.4
     # via pydantic
-pydantic-settings==2.14.2
+pydantic-settings==2.16.4
     # via naas-shared
 python-dotenv==1.2.2
     # via
@@ -52,13 +52,13 @@ python-dotenv==1.2.2
     #   uvicorn
 python-ldap==3.4.8
     # via -r requirements.in
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   -r requirements.in
     #   uvicorn
-redis==8.1.0
+redis==8.2.1
     # via naas-shared
-sqlalchemy==2.0.51
+sqlalchemy==2.1.10
     # via naas-shared
 starlette==1.7.0
     # via fastapi
@@ -71,6 +71,7 @@ typing-extensions==4.16.0
     #   opentelemetry-api
     #   pydantic
     #   pydantic-core
+    #   pydantic-settings
     #   sqlalchemy
     #   starlette
     #   typing-inspection
@@ -79,7 +80,7 @@ typing-inspection==0.4.2
     #   fastapi
     #   pydantic
     #   pydantic-settings
-uvicorn==0.55.0
+uvicorn==0.58.0
     # via -r requirements.in
 uvloop==0.22.1
     # via uvicorn

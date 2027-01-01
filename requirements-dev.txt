@@ -16,7 +16,7 @@ anyio==4.15.1
     #   starlette
 ast-serialize==0.5.0
     # via mypy
-asyncpg==0.31.0
+asyncpg==0.32.0
     # via naas-shared
 build==1.5.0
     # via pip-tools
@@ -28,7 +28,7 @@ click==8.4.1
     # via pip-tools
 coverage==7.14.1
     # via pytest-cov
-fastapi==0.165.0
+fastapi==0.170.9
     # via naas-shared
 greenlet==3.5.1
     # via sqlalchemy
@@ -87,7 +87,7 @@ pydantic==2.13.4
     #   pydantic-settings
 pydantic-core==2.46.4
     # via pydantic
-pydantic-settings==2.14.2
+pydantic-settings==2.16.4
     # via naas-shared
 pygments==2.20.0
     # via
@@ -114,15 +114,15 @@ pytest-timeout==2.4.0
     # via -r requirements-dev.in
 python-dotenv==1.2.2
     # via pydantic-settings
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via -r requirements-dev.in
-redis==8.1.0
+redis==8.2.1
     # via naas-shared
 rich==15.0.0
     # via -r requirements-dev.in
-ruff==0.17.6
+ruff==0.17.8
     # via -r requirements-dev.in
-sqlalchemy==2.0.51
+sqlalchemy==2.1.10
     # via naas-shared
 starlette==1.7.0
     # via fastapi
@@ -144,6 +144,7 @@ typing-extensions==4.16.0
     #   psycopg
     #   pydantic
     #   pydantic-core
+    #   pydantic-settings
     #   pytest-asyncio
     #   sqlalchemy
     #   starlette
